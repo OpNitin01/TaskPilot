@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskPilot</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="utility.css">
+</head>
+
+<body>
+    <header>
+        <nav class="align-item flex">
+            <strong>TaskPilot</strong>
+            <div class="navigations flex">
+                <a href="#dashboard">Dashboard</a>
+                <a href="#second">To Do List</a>
+                <a href="#second">Timer</a>
+                <a href="">Contact Us</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section id="dashboard" class="dashboard">
+            <div class="dashboard-left">
+                <h1>Welcome to TaskPilot</h1>
+                <p>Organize your tasks in one place, stay focused using structured timed study sessions, and track your
+                    daily goals with ease. This dashboard helps you plan your day better, reduce distractions, and build
+                    consistent habits by giving you a clear view of your progress — all through a simple, clean, and
+                    easy-to-use interface.</p>
+            </div>
+            <div class="nt-img">
+                <div>
+                    <img src="pen-square-svgrepo-com.svg" alt="">
+                    <img src="notebook-svgrepo-com.svg" alt="">
+                </div>
+                <div>
+                    <img src="notebook-bookmark-svgrepo-com.svg" alt="">
+                    <img src="list-check-svgrepo-com.svg" alt="">
+                </div>
+            </div>
+        </section>
+        <hr>
+
+        <section id="second" class="second flex">
+            <h1>Manage Your Tasks</h1>
+            <div id="card" class="cards">
+                <div class="func to-do">
+                    <h1>Your To-Do List</h1>
+                    <div class="input-box">
+                        <div class="int">
+                            <input type="text" id="taskInput" placeholder="Enter tasks">
+                            <button onclick="addTask()">Add</button>
+                        </div>
+                        <p>Your Tasks:-</p>
+                        <ul id="taskList"></ul>
+                    </div>
+                </div>
+                <div class="func timer-notes">
+                    <div>
+                        <h1>Focus Timer</h1>
+
+                        <div id="timer" class="timer">25:00</div>
+
+                        <div class="timer-buttons">
+                            <button onclick="startTimer()">Start</button>
+                            <button onclick="pauseTimer()">Pause</button>
+                            <button onclick="resetTimer()">Reset</button>
+                        </div>
+                    </div>
+                    <div class="notes">
+                        <h2>Quick Notes</h2>
+                        <textarea id="noteBox" placeholder="Write your notes here..."></textarea>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+        <hr>
+
+    </main>
+
+    <footer>
+        <ul>
+            <li>Terms And Conditon</li>
+            <li>Privacy</li>
+            <li>Business</li>
+            <li>Company</li>
+        </ul>
+        <ul>
+            <li>Terms And Conditon</li>
+            <li>Privacy</li>
+            <li>Business</li>
+            <li>Company</li>
+        </ul>
+        <span>© 2025 Task. All rights reserved.</span>
+    </footer>
+</body>
+<script src="script.js"></script>
+
+</html>
